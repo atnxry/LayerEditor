@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>CxQTabwidget</class>
+ <widget class="QWidget" name="CxQTabwidget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>601</width>
+    <height>450</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>CxQTabwidget</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="0" column="0">
+    <widget class="QTabWidget" name="tabWidget">
+     <property name="currentIndex">
+      <number>1</number>
+     </property>
+     <widget class="CxBitumenQTabPageWidget" name="tabBitumen">
+      <attribute name="title">
+       <string>沥青路面</string>
+      </attribute>
+     </widget>
+     <widget class="CxCementQTabPageWidget" name="tabCement">
+      <attribute name="title">
+       <string>水泥路面</string>
+      </attribute>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <customwidgets>
+  <customwidget>
+   <class>CxBitumenQTabPageWidget</class>
+   <extends>QWidget</extends>
+   <header location="global">cxbitumenqtabpagewidget.h</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>CxCementQTabPageWidget</class>
+   <extends>QWidget</extends>
+   <header location="global">cxcementqtabpagewidget.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

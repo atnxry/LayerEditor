@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>tylunMarkingClass</class>
+ <widget class="QMainWindow" name="tylunMarkingClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>539</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>tylunMarking</string>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <layout class="QHBoxLayout" name="horizontalLayout_3">
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_2" stretch="1,3">
+      <item>
+       <layout class="QVBoxLayout" name="verticalLayout" stretch="2,1,0,0">
+        <item>
+         <widget class="CxQLabel" name="label_front">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+            <horstretch>0</horstretch>
+            <verstretch>3</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout">
+          <item>
+           <widget class="QLineEdit" name="lineEdit_FrameNrOfTotal"/>
+          </item>
+          <item>
+           <widget class="QPushButton" name="pushButton_LastImage">
+            <property name="text">
+             <string>上一张</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="pushButton_NextImage">
+            <property name="text">
+             <string>下一张</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="CxQTabwidget" name="widget" native="true">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+            <horstretch>0</horstretch>
+            <verstretch>2</verstretch>
+           </sizepolicy>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTextEdit" name="textEdit">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+            <horstretch>0</horstretch>
+            <verstretch>1</verstretch>
+           </sizepolicy>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="CxQLabel" name="label_mark">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+          <horstretch>3</horstretch>
+          <verstretch>3</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menuBar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menu_S">
+    <property name="title">
+     <string>系统(&amp;S)</string>
+    </property>
+    <addaction name="actionSysOpenProject"/>
+    <addaction name="actionSysCreateProject"/>
+    <addaction name="separator"/>
+    <addaction name="actionSysSaveCurrentImage"/>
+    <addaction name="actionSysCloseCurrentProject"/>
+    <addaction name="separator"/>
+    <addaction name="actionSysExit"/>
+   </widget>
+   <widget class="QMenu" name="menu_2">
+    <property name="title">
+     <string>视图</string>
+    </property>
+    <addaction name="actionLastImage"/>
+    <addaction name="actionNextImage"/>
+    <addaction name="actionGotoImage"/>
+   </widget>
+   <widget class="QMenu" name="menu">
+    <property name="title">
+     <string>设置</string>
+    </property>
+    <addaction name="actionLogDebugOn"/>
+    <addaction name="actionLogDebugOff"/>
+   </widget>
+   <widget class="QMenu" name="menu_3">
+    <property name="title">
+     <string>帮助</string>
+    </property>
+    <addaction name="actionTechSupport"/>
+    <addaction name="actionAbout"/>
+   </widget>
+   <addaction name="menu_S"/>
+   <addaction name="menu_2"/>
+   <addaction name="menu"/>
+   <addaction name="menu_3"/>
+  </widget>
+  <widget class="QToolBar" name="mainToolBar">
+   <attribute name="toolBarArea">
+    <enum>TopToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+  </widget>
+  <widget class="QStatusBar" name="statusBar"/>
+  <action name="actionSysOpenProject">
+   <property name="text">
+    <string>打开工程(&amp;O)</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+O</string>
+   </property>
+  </action>
+  <action name="actionSysCloseCurrentProject">
+   <property name="text">
+    <string>关闭当前工程(&amp;C)</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+C</string>
+   </property>
+  </action>
+  <action name="actionSysSaveCurrentImage">
+   <property name="text">
+    <string>保存(&amp;S)</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+S</string>
+   </property>
+  </action>
+  <action name="actionSysSaveCurrentProject">
+   <property name="text">
+    <string>保存当前工程</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+Shift+S</string>
+   </property>
+  </action>
+  <action name="actionNextImage">
+   <property name="text">
+    <string>下一张(&amp;N)</string>
+   </property>
+   <property name="toolTip">
+    <string>下一张(&amp;N)</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+N</string>
+   </property>
+  </action>
+  <action name="actionLastImage">
+   <property name="text">
+    <string>上一张(&amp;L)</string>
+   </property>
+   <property name="toolTip">
+    <string>上一张(&amp;L)</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+L</string>
+   </property>
+  </action>
+  <action name="actionGotoImage">
+   <property name="text">
+    <string>跳转(&amp;G)</string>
+   </property>
+   <property name="toolTip">
+    <string>跳转(&amp;G)</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+G</string>
+   </property>
+  </action>
+  <action name="actionSysCreateProject">
+   <property name="text">
+    <string>创建工程</string>
+   </property>
+  </action>
+  <action name="actionSysCloseAllProject">
+   <property name="text">
+    <string>关闭所有</string>
+   </property>
+  </action>
+  <action name="actionSysSaveAllProject">
+   <property name="text">
+    <string>保存所有工程</string>
+   </property>
+  </action>
+  <action name="actionSysExit">
+   <property name="text">
+    <string>退出</string>
+   </property>
+  </action>
+  <action name="actionLogDebugOn">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="text">
+    <string>打开日志</string>
+   </property>
+  </action>
+  <action name="actionLogDebugOff">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="text">
+    <string>关闭日志</string>
+   </property>
+  </action>
+  <action name="actionTechSupport">
+   <property name="text">
+    <string>技术支持</string>
+   </property>
+  </action>
+  <action name="actionAbout">
+   <property name="text">
+    <string>关于</string>
+   </property>
+  </action>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <customwidgets>
+  <customwidget>
+   <class>CxQLabel</class>
+   <extends>QLabel</extends>
+   <header location="global">cxqlabel.h</header>
+  </customwidget>
+  <customwidget>
+   <class>CxQTabwidget</class>
+   <extends>QWidget</extends>
+   <header>cxqtabwidget.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources>
+  <include location="tylunMarking.qrc"/>
+ </resources>
+ <connections/>
+</ui>
